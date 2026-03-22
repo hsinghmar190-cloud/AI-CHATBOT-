@@ -1,2 +1,20 @@
 # AI-CHATBOT-
-I have built practical projects like a GUI-based AI Chatbot using Python and Tkinter, demonstrating my ability to design user interfaces and implement logic effectively.
+# AI Chatbot 🤖
+
+This is a simple GUI-based AI Chatbot built using Python and Tkinter.
+
+## Features
+- Interactive chat interface
+- Predefined intelligent responses
+- Easy to use
+
+## Tech Stack
+- Python
+- Tkinter
+
+## How to Run
+1. Install Python
+2. Run: python chatbot.py
+
+## Author
+Himanshu
